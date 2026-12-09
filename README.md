@@ -8,6 +8,11 @@
 
 BlackWall is a zero-trust, high-assurance AI containment and safety gateway designed to guard autonomous LLM interactions. It enforces a strict **Dual-Barrier Sandwich** (`Ingress -> Gemma Brain -> Egress`) that inspects both incoming prompts and outgoing model responses before releasing data to the end user.
 
+
+<img src="https://github.com/parsabe/BlackWall/blob/master/logo.png" alt="BlackWall Web Sandbox Console" style="max-width: 100%; height: auto;" />
+
+
+
 <table width="100%">
   <tr>
     <td width="72%" align="center" valign="middle">
